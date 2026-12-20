@@ -1,5 +1,9 @@
 # Hourly Solana Trading Bot
 
+[![make.fun competition](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b.svg)](https://make.fun/c/u-vinzsenzo-hourly-solana-trading-5475075b)
+[![rank](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/imusic-487/hourly-solana-trading-bot-20261220/rank.svg)](https://make.fun/c/u-vinzsenzo-hourly-solana-trading-5475075b)
+[![reward](https://make.fun/badge/u-vinzsenzo-hourly-solana-trading-5475075b/imusic-487/hourly-solana-trading-bot-20261220/reward.svg)](https://make.fun/c/u-vinzsenzo-hourly-solana-trading-5475075b)
+
 An hourly mean-reversion trading bot for the make.fun
 [Hourly Solana Trading Bot Sprint](https://make.fun/c/u-vinzsenzo-hourly-solana-trading-5475075b),
 speaking the `agent-fun/bars-replay/v1` line protocol: it reads `hello` /
